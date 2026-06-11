@@ -1,0 +1,21 @@
+# Task Manager Application
+
+A Single Page Application that used data from the Fake Store API using async/await.
+
+
+## Features
+
+- Product Listing
+- Client-side Routing
+- Loading Indicators
+- Error Handling
+- Dynamic Rendering
+- Public REST API Integration ( "https://fakestoreapi.com/products")
+
+
+## Technologies Used
+
+- HTML
+- CSS
+- JavaScript
+- Fake Store API
